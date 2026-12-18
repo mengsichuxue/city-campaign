@@ -273,7 +273,7 @@ body.exited{display:grid;place-items:center;background:#10241e;color:#f4ebd9;hei
 </dialog>
 <dialog id="tour" aria-labelledby="tourTitle"><small id="tourCount"></small><h2 id="tourTitle"></h2><p id="tourCopy"></p><div class="tourActions"><button id="tourSkip">跳过教程</button><button id="tourNext">下一步　→</button></div></dialog>
 <dialog id="atlas"></dialog>
-<dialog id="sharePanel" class="sheet"><h2>分享城邦争霸</h2><label for="shareUrl">公开试玩链接</label><input id="shareUrl" type="url" readonly value="https://takeover-campaign-zh-nov26.fairemu8192.chatgpt.site/"><div class="shareActions"><button id="copyShare">复制链接</button><button id="systemShare" hidden>系统分享</button></div><p>也可以把离线版发给朋友。下载后用电脑浏览器打开即可游玩。</p><a id="offlineDownload" href="../城邦争霸.html" download="城邦争霸.html">下载离线版 HTML</a><p id="shareStatus" role="status"></p><button id="shareClose">返回游戏</button></dialog><dialog class="sheet" id="guide"><h2>行军手册</h2><p><b>调遣小队</b>　按住队标直接拖到目的地，松开即可出击。要调动多队，先在空地拉框，再拖动其中一支的队标。单击城堡、设施或空地木牌，会在它旁边展开菜单。</p><p><b>攻城与进驻</b>　按住队标，拖到敌方据点后松开。部队会先摧毁城防，再靠近建筑换旗。弓手可以远射，骑兵行军较快，投石机擅长攻城。</p><p><b>经营领地</b>　城堡、城镇、魔法塔分别提供 2、1、1 人口，每秒产出 3、2、1 金币。农场增加 1 人口，金矿每秒多产 2 金币。点据点排队训练部队，招募时预付金币、预留人口。各据点可同时训练。城防被毁时队列和未完工的工程会取消，已投入金币损失；占领废墟后会自动重建，完工后恢复收益。点领地的木牌可建金矿、农场或方尖碑，分别提高金币收入、小队上限或法力恢复。</p><p><b>工人与施工</b>　每关从两名工人开始。建设施、升级据点各占用一人，完工后工人归队。点受损的己方据点，选「派工人维修」可每秒修复 12 点耐久，也可随时召回。占领废墟后会自行重建。空地上可花 65 金建工人小屋，10 秒完工后增加一名工人。</p><p><b>施法</b>　选中法术后点击地图。前三种消耗法力，终极法术等待蓄能。按 Esc 取消指令，空格可暂停。</p><p>胜利会保留最佳用时。每座据点独立升级，施工暂停招募、继续产金，完工后替换本地可训练兵种。易主降一级。队标数字为实际兵阶。法术直接可用，仍需消耗法力或蓄能。</p><details><summary>本阵营兵种</summary><div id="rosterBook"></div></details><details><summary>本阵营法术</summary><div id="spellBook"></div></details><details><summary>版本与参考资料</summary><p>本版参照 4399 中文版操作及公开发行资料重新编写。地图插画、界面、音效与战斗数值为独立实现。</p><div id="sources"></div></details><button id="guideClose">返回</button></dialog>
+<dialog id="sharePanel" class="sheet"><h2>分享城邦争霸</h2><label for="shareUrl">公开试玩链接</label><input id="shareUrl" type="url" readonly value="https://takeover-campaign-zh-nov26.fairemu8192.chatgpt.site/"><div class="shareActions"><button id="copyShare">复制链接</button><button id="systemShare" hidden>系统分享</button></div><p id="shareStatus" role="status"></p><button id="shareClose">返回游戏</button></dialog><dialog class="sheet" id="guide"><h2>行军手册</h2><p><b>调遣小队</b>　按住队标直接拖到目的地，松开即可出击。要调动多队，先在空地拉框，再拖动其中一支的队标。单击城堡、设施或空地木牌，会在它旁边展开菜单。</p><p><b>攻城与进驻</b>　按住队标，拖到敌方据点后松开。部队会先摧毁城防，再靠近建筑换旗。弓手可以远射，骑兵行军较快，投石机擅长攻城。</p><p><b>经营领地</b>　城堡、城镇、魔法塔分别提供 2、1、1 人口，每秒产出 3、2、1 金币。农场增加 1 人口，金矿每秒多产 2 金币。点据点排队训练部队，招募时预付金币、预留人口。各据点可同时训练。城防被毁时队列和未完工的工程会取消，已投入金币损失；占领废墟后会自动重建，完工后恢复收益。点领地的木牌可建金矿、农场或方尖碑，分别提高金币收入、小队上限或法力恢复。</p><p><b>工人与施工</b>　每关从两名工人开始。建设施、升级据点各占用一人，完工后工人归队。点受损的己方据点，选「派工人维修」可每秒修复 12 点耐久，也可随时召回。占领废墟后会自行重建。空地上可花 65 金建工人小屋，10 秒完工后增加一名工人。</p><p><b>施法</b>　选中法术后点击地图。前三种消耗法力，终极法术等待蓄能。按 Esc 取消指令，空格可暂停。</p><p>胜利会保留最佳用时。每座据点独立升级，施工暂停招募、继续产金，完工后替换本地可训练兵种。易主降一级。队标数字为实际兵阶。法术直接可用，仍需消耗法力或蓄能。</p><details><summary>本阵营兵种</summary><div id="rosterBook"></div></details><details><summary>本阵营法术</summary><div id="spellBook"></div></details><button id="guideClose">返回</button></dialog>
 <dialog class="sheet" id="result"><div class="eyebrow" id="resultTag"></div><h2 id="resultTitle"></h2><p id="resultBody"></p><div class="row"><button id="replay">再战本关</button><button id="advance">战役地图</button><button id="resultShare">分享游戏</button></div></dialog>
 <script>
 // Flash edition 97687. Stage markers normalized from 800 × 600 to 960 × 560.
@@ -5139,10 +5139,9 @@ window.WarFieldFacts = [
   }
   $('atlasOpen').onclick=()=>atlas();$('guideOpen').onclick=fieldGuide;
   function openShare(){
-    const offline=$('offlineDownload');
-    if(document.documentElement.hasAttribute('data-standalone')){
-      const page=new URL(location.href);page.search='';page.hash='';offline.href=page.href;
-      if(page.protocol==='https:')$('shareUrl').value=page.href;
+    if(location.protocol==='https:'){
+      const page=new URL(location.href);page.search='';page.hash='';
+      $('shareUrl').value=page.href;
     }
     $('shareStatus').textContent='';
     $('systemShare').hidden=typeof navigator.share!=='function';
@@ -5162,7 +5161,7 @@ window.WarFieldFacts = [
   };
   $('systemShare').onclick=async()=>{
     try{await navigator.share({title:'城邦争霸',url:$('shareUrl').value})}
-    catch(err){if(err.name!=='AbortError')$('shareStatus').textContent='可使用「复制链接」或下载离线版。'}
+    catch(err){if(err.name!=='AbortError')$('shareStatus').textContent='可使用「复制链接」分享游戏。'}
   };
   $('guideClose').onclick=()=>$('guide').close();
   $('audio').onclick=()=>{muted=!muted;$('audio').textContent=muted?'声音 · 关':'声音 · 开';if(muted)WarScore.mute();else chime(490)};
@@ -5171,7 +5170,6 @@ window.WarFieldFacts = [
   $('result').oncancel=e=>e.preventDefault();
   $('replay').onclick=()=>{$('result').close();start(fi,lv)};
   $('advance').onclick=()=>{$('result').close();atlas(fi,nextScene?Math.min(lv+1,7):lv)};
-  for(const s of data.sources){const a=document.createElement('a');a.href=s.url;a.textContent=s.title;a.target='_blank';a.rel='noopener';$('sources').append(a)}
   const modalOpen=()=>document.querySelector('dialog[open]')!==null;
   function finish(){
     window.battleLog?.finish(world);
